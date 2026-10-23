@@ -39,6 +39,7 @@ export const MACHINES: Machine[] = [
       { id: "cookie", name: "печиво", icon: "🍪", price: 1, coin: "hrukoin" },
       { id: "salo", name: "сало", icon: "🥓", price: 2, coin: "hrukoin" },
       { id: "energy", name: "енергетик", icon: "⚡", price: 2, coin: "murkoin" },
+      { id: "soda", name: "газіровка", icon: "🫧", price: 1, coin: "hrukoin" },
       { id: "tangerine", name: "мандаринка", icon: "🍊", price: 1, coin: "murkoin" },
     ],
   },
