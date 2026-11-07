@@ -80,14 +80,14 @@ To connect a group:
    before the webhook is set; store it as the item's `chat` field:
 
    ```bash
-   curl -s "https://api.telegram.org/bot$(op read op://Personal/lilguys-office-telegram/credential)/getUpdates"
+   curl -s "https://api.telegram.org/bot$(op read op://Agents/lilguys-office-telegram/credential)/getUpdates"
    ```
 
    Give the Worker both:
 
    ```bash
-   op read op://Personal/lilguys-office-telegram/credential | wrangler secret put TELEGRAM_TOKEN
-   op read op://Personal/lilguys-office-telegram/chat | wrangler secret put TELEGRAM_CHAT
+   op read op://Agents/lilguys-office-telegram/credential | wrangler secret put TELEGRAM_TOKEN
+   op read op://Agents/lilguys-office-telegram/chat | wrangler secret put TELEGRAM_CHAT
    ```
 
 4. `GET /telegram` (with the office token) points the bot's webhook at the Worker and reports the
