@@ -1,5 +1,7 @@
 # lilguys — working on this repo
 
+Work together in the shared main checkout so every session can use work in progress, tools and doctrine immediately. Use a separate worktree only when the owner explicitly requests one for a specific purpose. Coordinate edits, commit only your own paths in small steps and push each commit promptly for remote backup within the project's branch and release rules. When the purpose ends, integrate promptly, check all sessions and preserve local work before retiring the worktree.
+
 Read [docs/philosophy.md](docs/philosophy.md) **before** changing behaviour. It is design law, not
 background: it decides ambiguous cases, and its eight prohibitions apply whether or not a change
 compiles and works.

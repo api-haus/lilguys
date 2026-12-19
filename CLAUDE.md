@@ -1,5 +1,7 @@
 # lilguys
 
+Work together in the shared main checkout so every session can use work in progress, tools and doctrine immediately. Use a separate worktree only when the owner explicitly requests one for a specific purpose. Coordinate edits, commit only your own paths in small steps and push each commit promptly for remote backup within the project's branch and release rules. When the purpose ends, integrate promptly, check all sessions and preserve local work before retiring the worktree.
+
 ## My input devices are mine
 Never move my cursor, synthesise a click, or send keystrokes to my session — no `hyprctl dispatch
 movecursor`, no `ydotool`, no virtual pointer — not even to test the thing I asked you to build, and
